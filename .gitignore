@@ -1,0 +1,11 @@
+# 含 Cookie / token，切勿提交
+config.json
+
+data/
+logs/
+
+__pycache__/
+*.py[cod]
+*.tmp
+*.corrupt.json
+.workbuddy/

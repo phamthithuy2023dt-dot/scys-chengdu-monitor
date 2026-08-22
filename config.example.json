@@ -1,0 +1,54 @@
+{
+  "_说明": "复制本文件为 config.json 后填写。也可以直接用「1-打开配置面板.bat」图形化填写。",
+
+  "scys": {
+    "api_url": "https://scys.com/search/party/list",
+    "cookie": "在浏览器登录 scys.com 后，F12 → Network → 任意请求 → Request Headers → cookie 整行复制到这里",
+    "x_token": "F12 → Application → Local Storage → https://scys.com → 键名 __user_token.v3 的值",
+    "city": "成都市",
+    "city_keyword": "成都",
+    "per_page": 20,
+    "max_pages": 3,
+    "not_type": "8",
+    "order_by": "default",
+    "extra_headers": {},
+    "refresh": {
+      "enabled": false,
+      "curl": "选填。在浏览器里抓到『刷新登录态/返回新 token』的请求后，F12 → 右键 → Copy as cURL 粘到这里，可让监控自动续期 Cookie。",
+      "url": "",
+      "method": "POST",
+      "token_path": "data.token",
+      "cookie_path": "",
+      "body": {},
+      "extra_headers": {}
+    }
+  },
+
+  "pushplus": {
+    "token": "微信扫码关注 pushplus 公众号后，在 pushplus.plus 个人中心复制的 token",
+    "topic": "",
+    "template": "html",
+    "channel": "wechat"
+  },
+
+  "serverchan": {
+    "sendkey": "在 sct.ftqq.com 微信扫码登录后，SendKey 页面复制的密钥（Server酱 Turbo，免费 5 条/天）",
+    "channel": "",
+    "url": "https://sctapi.ftqq.com"
+  },
+
+  "push": {
+    "channel": "pushplus"
+  },
+
+  "monitor": {
+    "only_future": true,
+    "interval_minutes": 12,
+    "first_run_silent": true,
+    "max_push_per_run": 5,
+    "merge_push": true,
+    "max_push_per_day": 5,
+    "daily_summary": true,
+    "daily_hour": 9
+  }
+}
